@@ -1,0 +1,16 @@
+.header .container{
+    background-color: rgb(136, 138, 255);
+    padding: 30px 20px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header__logo{
+font-size: 40px;
+color: rgb(142, 85, 196);
+}
+.header__menu{
+    display: flex;
+gap: 50px;
+}
