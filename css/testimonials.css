@@ -27,3 +27,37 @@
     background-color: #fff;
     border-radius: 12px;
 }
+
+.testimonials__card {
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 250ms ease, box-shadow 250ms ease;
+}
+
+.testimonials__card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.testimonials__text {
+    margin-bottom: 25px;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #555;
+}
+
+.testimonials__text::before {
+    content: "“";
+    display: block;
+    margin-bottom: 10px;
+    font-size: 42px;
+    line-height: 1;
+    color: #2196f3;
+}
+
+.testimonials__author {
+    font-size: 16px;
+    font-weight: 700;
+    color: #2f303a;
+}
+
