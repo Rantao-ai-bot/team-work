@@ -1,0 +1,13 @@
+.portfolio{
+    padding-top: 80px;
+    padding-bottom: 80px;
+    background-color: antiquewhite;
+}
+
+.portfolio__title{
+    font-size: 34px;
+    font-style: italic;
+    text-align: center;
+    margin-bottom: 30px;
+    color: red;
+}
