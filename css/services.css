@@ -3,10 +3,29 @@
   font-weight: 700;
   color: orangered;
   text-align: center;
+  padding-bottom: 15px;
 }
 .services__description {
   font-size: 22px;
   font-weight: 600;
   text-align: center;
   color: rgb(194, 128, 6);
+  padding-bottom: 15px;
+}
+.services__list {
+  display: flex;
+  gap: 15px;
+  flex-direction: ro;
+}
+.services__card {
+  border: 3px solid rgb(255, 102, 47);
+  border-radius: 15px;
+  height: 350px;
+  width: 100%;
+  margin-bottom: 25px;
+}
+.services__card-title {
+  color: rgb(182, 118, 0);
+  text-align: center;
+  padding-bottom: 45px;
 }
