@@ -1,0 +1,48 @@
+
+.footer * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.footer {
+    background-color: #111827; 
+    color: #9ca3af;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    padding: 60px 0 30px;
+}
+
+.footer__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer__top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #1f2937; 
+}
+
+.footer__info {
+    max-width: 300px;
+}
+
+.footer__logo {
+    display: inline-block;
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+    text-decoration: none;
+    margin-bottom: 15px;
+    letter-spacing: -0.5px;
+}
+
+.footer__description {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
