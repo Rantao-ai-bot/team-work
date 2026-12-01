@@ -1,0 +1,15 @@
+.header .container{
+    background-color: rgb(136, 138, 255);
+    padding: 30px 20px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+.header__menu{
+    display: flex;
+gap: 50px;
+}
+.header__link{
+    color: black;
+    font-size: 20px;
+}
