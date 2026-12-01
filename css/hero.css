@@ -1,0 +1,17 @@
+.hero {
+  padding: 80px 20px;
+  background-color: #f8f5f2;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.hero__container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
