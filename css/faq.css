@@ -51,3 +51,26 @@
     color: #666;
     margin: 0;
 }
+
+@media (max-width: 768px) {
+    .faq {
+        padding: 50px 0;
+    }
+
+    .faq__title {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+
+    .faq__item {
+        padding: 20px;
+    }
+
+    .faq__question {
+        font-size: 18px;
+    }
+
+    .faq__answer {
+        font-size: 15px;
+    }
+}
